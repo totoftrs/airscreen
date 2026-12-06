@@ -1,9 +1,11 @@
 import { Link } from 'react-router-dom'
+import { BlockedScreen } from '../components/BlockedScreen'
 import styles from './IFEPage.module.css'
 
 export const IFEPage = () => {
     return (
         <div className={styles.wrapper}>
+            <BlockedScreen message="Cette application est conçue pour tablette ou ordinateur en mode paysage." />
             <nav className={styles.navbar}>
                 <Link to="/" className={styles.logo}>AirScreen</Link>
             </nav>

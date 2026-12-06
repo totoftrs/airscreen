@@ -7,7 +7,6 @@ import { MusicPage } from './pages/MusicPage'
 import { ServicesPage } from './pages/ServicesPage'
 import { AccueilPage } from './pages/AccueilPage'
 import { IFEPage } from './pages/IFEPage'
-import { BlockedScreen } from './components/BlockedScreen'
 import './App.css'
 import { Layout } from './components/Layout'
 
@@ -15,7 +14,6 @@ function App() {
 
   return (
     <>
-      <BlockedScreen message="Cette application est conçue pour tablette ou ordinateur en mode paysage." />
       <BrowserRouter>
         <Routes>
           <Route path='/' element={<AccueilPage />} />
