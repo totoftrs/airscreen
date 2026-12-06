@@ -37,7 +37,7 @@ export const AccueilPage = () => {
                 </p>
                 <h2 className={styles.aboutTitle}>À propos</h2>
                 <p className={styles.aboutText}>
-                    Antillais né à Paris, voilà près de 30 ans que je reviens régulièrement dans les Caraïbes — et toujours ce même constat. Le trajet est long, malgré des films de qualité qui font passer le temps, et à mon arrivée à la commune du Diamant, je rencontre toujours des touristes qui cherchent des activités à faire.
+                    Antillais né à Paris, voilà près de 30 ans que je reviens régulièrement dans les Caraïbes — et toujours ce même constat. Le trajet est long, malgré des films de qualité qui font passer le temps, et à mon arrivée, je rencontre toujours des touristes qui cherchent des activités à faire.
                 </p>
                 <p className={styles.aboutText}>
                     Et si on profitait du parcours pour explorer la destination ? Connaître son histoire ? Verrons-nous un jour le tour cycliste de la Guadeloupe ou le tour des yoles de la Martinique lors de notre vol ? Tant de questions qui, je l'espère, trouveront réponse un jour.
