@@ -10,7 +10,7 @@ type NavItem = {
 }
 
 const items: NavItem[] = [
-    { label: 'Accueil', icon: MdFlight, url: '/' },
+    { label: 'Accueil', icon: MdFlight, url: '/accueil' },
     { label: 'Médias', icon: MdVideoLibrary, url: '/media' },
     { label: 'Musique', icon: MdHeadphones, url: '/music' },
     { label: 'À bord', icon: MdRoomService, url: '/services' },
