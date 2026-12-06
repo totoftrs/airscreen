@@ -62,3 +62,24 @@
   border: none;
   display: block;
 }
+
+/* ── Mobile ── */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 20px;
+    height: 56px;
+  }
+
+  .tagline {
+    font-size: 0.85rem;
+    padding: 0 16px;
+    margin-bottom: 16px;
+  }
+
+  .tablet {
+    width: calc(100vw - 32px);
+    height: calc((100vw - 32px) * 0.668);
+    border-width: 8px;
+    border-radius: 16px;
+  }
+}

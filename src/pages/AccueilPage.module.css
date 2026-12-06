@@ -82,6 +82,35 @@
   line-height: 1.3;
 }
 
+/* ── Mobile ── */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 20px;
+    height: 56px;
+  }
+
+  .logo {
+    font-size: 1.1rem;
+  }
+
+  .links {
+    gap: 16px;
+  }
+
+  .link {
+    font-size: 0.75rem;
+  }
+
+  .heroOverlay {
+    padding: 60px 24px 0;
+  }
+
+  .heroTitle {
+    font-size: 1.6rem;
+    max-width: 100%;
+  }
+}
+
 /* ── About ── */
 .about {
   max-width: 800px;

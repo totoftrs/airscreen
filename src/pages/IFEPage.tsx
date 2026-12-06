@@ -5,7 +5,7 @@ import styles from './IFEPage.module.css'
 export const IFEPage = () => {
     return (
         <div className={styles.wrapper}>
-            <BlockedScreen message="Cette application est conçue pour tablette ou ordinateur en mode paysage." />
+            <BlockedScreen message="Pour une meilleure expérience, testez l'IFE sur tablette ou ordinateur." />
             <nav className={styles.navbar}>
                 <Link to="/" className={styles.logo}>AirScreen</Link>
             </nav>

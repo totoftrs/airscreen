@@ -9,7 +9,7 @@ export const Layout = () => {
 
     return (
         <div className={styles.layout}>
-            <BlockedScreen message="Cette application est conçue pour tablette ou ordinateur en mode paysage." />
+            <BlockedScreen message="Pour une meilleure expérience, testez l'IFE sur tablette ou ordinateur." />
             <TopBar />
             <main className={styles.content}>
                 <div key={location.pathname} className={styles.page}>
