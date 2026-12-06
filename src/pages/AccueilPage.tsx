@@ -8,7 +8,6 @@ export const AccueilPage = () => {
             <nav className={styles.navbar}>
                 <span className={styles.logo}>AirScreen</span>
                 <div className={styles.links}>
-                    <Link to="/ife" className={styles.link}>Mon IFE</Link>
                     <a href="mailto:c.guillaume027@gmail.com" className={styles.link}>
                         c.guillaume027@gmail.com
                     </a>
@@ -27,6 +26,7 @@ export const AccueilPage = () => {
                 <img src={caraibsImg} alt="Caraïbes" className={styles.heroImg} />
                 <div className={styles.heroOverlay}>
                     <h1 className={styles.heroTitle}>Une expérience repensée pour les longs trajets.</h1>
+                    <Link to="/ife" className={styles.heroBtn}>Mon IFE</Link>
                 </div>
             </section>
 
