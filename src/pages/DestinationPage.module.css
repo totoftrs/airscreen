@@ -4,12 +4,14 @@
   height: 100%;
   background: linear-gradient(135deg, #1a2035 0%, #16213e 50%, #1a2535 100%);
   color: #fff;
+  overflow: hidden;
 }
 
+/* Chips */
 .chips {
   display: flex;
   gap: 8px;
-  padding: var(--spacing-lg) var(--spacing-lg) 0;
+  padding: var(--spacing-lg) var(--spacing-lg) var(--spacing-md);
   overflow-x: auto;
   scrollbar-width: none;
   flex-shrink: 0;
@@ -42,4 +44,111 @@
   border-color: rgba(255, 255, 255, 0.35);
   color: #fff;
   font-weight: 600;
+}
+
+/* Grille — chip "Tous" */
+.grid {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0 var(--spacing-lg) var(--spacing-lg);
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--spacing-md);
+  align-content: start;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.15) transparent;
+}
+
+.grid::-webkit-scrollbar {
+  width: 4px;
+}
+
+.grid::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+}
+
+/* Scroll vertical — chips filtrées */
+.carousel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  padding: 0 var(--spacing-lg) var(--spacing-lg);
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.15) transparent;
+}
+
+.carousel::-webkit-scrollbar {
+  width: 4px;
+}
+
+.carousel::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+}
+
+/* Card grille */
+.card {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background: rgba(255, 255, 255, 0.05);
+  cursor: pointer;
+}
+
+.card:hover .label {
+  opacity: 1;
+}
+
+/* Card pleine largeur (scroll vertical) */
+.cardFull {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: rgba(255, 255, 255, 0.05);
+  cursor: pointer;
+}
+
+.cardFull:hover .label {
+  opacity: 1;
+}
+
+.media {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.label {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 24px 10px 8px;
+  background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+  font-size: var(--font-sm);
+  font-weight: 500;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+/* 800×600 */
+@media (max-width: 900px), (max-height: 650px) {
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  }
+}
+
+/* 1366×1024 */
+@media (min-width: 1300px) and (min-height: 900px) {
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  }
 }
