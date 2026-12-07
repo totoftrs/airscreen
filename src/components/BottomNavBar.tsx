@@ -1,6 +1,6 @@
 import { NavLink } from "react-router-dom"
 import type { IconType } from "react-icons"
-import { MdFlight, MdVideoLibrary, MdHeadphones, MdRoomService } from "react-icons/md"
+import { MdFlight, MdVideoLibrary, MdHeadphones, MdRoomService, MdExplore } from "react-icons/md"
 import styles from "./BottomNavBar.module.css"
 
 type NavItem = {
@@ -14,6 +14,7 @@ const items: NavItem[] = [
     { label: 'Médias', icon: MdVideoLibrary, url: '/media' },
     { label: 'Musique', icon: MdHeadphones, url: '/music' },
     { label: 'À bord', icon: MdRoomService, url: '/services' },
+    { label: 'Destination', icon: MdExplore, url: '/destination' },
 ]
 
 export const BottomNavBar = () => {

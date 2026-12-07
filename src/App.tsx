@@ -5,6 +5,7 @@ import { MediaPage } from './pages/MediaPage'
 import { MediaPageDetail } from './pages/MediaDetailPage'
 import { MusicPage } from './pages/MusicPage'
 import { ServicesPage } from './pages/ServicesPage'
+import { DestinationPage } from './pages/DestinationPage'
 import { AccueilPage } from './pages/AccueilPage'
 import { IFEPage } from './pages/IFEPage'
 import './App.css'
@@ -24,6 +25,7 @@ function App() {
             <Route path='/media/:title' element={<MediaPageDetail />} />
             <Route path='/music' element={<MusicPage />} />
             <Route path='/services' element={<ServicesPage />} />
+            <Route path='/destination' element={<DestinationPage />} />
           </Route>
         </Routes>
       </BrowserRouter>
